@@ -27,6 +27,9 @@ jobs:
           node-version: '22'
       - run: npm ci --no-audit --no-fund
         working-directory: host-sdk
+      # Older host SDK revisions predate the product demo encoder.
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund mediabunny@1.66.8 three@0.187.0 @types/three@0.187.0
+        working-directory: host-sdk
       - run: node scripts/build.mjs host-sdk
       - name: Build release archive
         env:

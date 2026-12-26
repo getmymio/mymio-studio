@@ -19,16 +19,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: getmymio/mymio-app
-          ref: ${{ vars.MYMIO_HOST_SDK_REF || '3687ee26cde5833ed62211516ec608dd95be280a' }}
+          ref: ${{ vars.MYMIO_HOST_SDK_REF || '8dbae02384ba9c3932264bda36b8f25135cf93b9' }}
           path: host-sdk
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - run: npm ci --no-audit --no-fund
-        working-directory: host-sdk
-      # Older host SDK revisions predate the product demo encoder.
-      - run: npm install --no-save --ignore-scripts --no-audit --no-fund mediabunny@1.66.8 three@0.187.0 @types/three@0.187.0
         working-directory: host-sdk
       - run: node scripts/build.mjs host-sdk
       - name: Build release archive

@@ -20,7 +20,14 @@ await cp(join(host, 'package.json'), join(workspace, 'package.json'));
 const sharedResources = join(workspace, 'core/mymio_heart');
 await mkdir(sharedResources, { recursive: true });
 await cp(join(host, 'core/mymio_heart/larynx_fx_presets.json'), join(sharedResources, 'larynx_fx_presets.json'));
-await cp(join(root, 'host-ui'), join(web, 'src'), { recursive: true });
+// Keep the host's shared screens together with their theme styles and navigation.
+const overlay = join(root, 'host-ui');
+const sharedScreens = new Set(['speech-sandbox', 'voice-import', 'voice-library']
+  .map(name => join(overlay, 'components', name + '.tsx')));
+await cp(overlay, join(web, 'src'), {
+  recursive: true,
+  filter: source => !sharedScreens.has(source),
+});
 await cp(join(root, 'app'), application, { recursive: true });
 if (applicationName === 'live') {
   await cp(join(host, 'apps/live/package.json'), join(application, 'package.json'));

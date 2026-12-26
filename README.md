@@ -23,6 +23,12 @@ For episodes sent from **Guest Room**, open **Tools → Episode layout and sound
 2. Choose **Find clips**. In **Review**, check the cut and layout. Open **Regions** to correct a camera or chat box for a scene, or draw an object to follow. Press **A** to accept or **R** to reject and advance.
 3. Under **Exports**, render the accepted clips and download each MP4 and its available subtitles. If a moment is missing, go back to **Scan → Find by phrase** and enter words from the saved captions. Earlier scans keep their decisions.
 
+## Plan YouTube releases
+
+In **Clip Farm → Prepare my week**, choose a saved recording, a YouTube or Twitch link, or an earlier export. Enable **Watch a Twitch channel** to check for finished streams while Yap! is running. Use recordings you have permission to download and publish.
+
+Review the vertical cuts, edit titles and descriptions, and approve your picks. Open **Connect YouTube** once to choose a Google desktop OAuth client file and sign in. Under **Approved**, choose an audience and visibility. For scheduled releases, check each local time and confirm the channel. Keep Yap! running until transfers finish. Check **Uploads** before retrying an interrupted transfer.
+
 ## Make a product video
 
 1. Open **Video editor → Product demo**. Drop clips and screenshots in order, capture a tab or open **Plan a walkthrough** to find useful moments in a recording. A short brief helps match speech and screen changes.

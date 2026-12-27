@@ -25,11 +25,16 @@ For episodes sent from **Guest Room**, open **Tools → Episode layout and sound
 
 ## Plan YouTube releases
 
-The YouTube library needs the [updated Yap! host](https://github.com/getmymio/mymio-app/commit/a25836e1c9c838a8a9d0f2acd70dcb1e8fb26419) or later and the current Studio source. See the [build and setup guide](https://getmymio.github.io/addons/studio/#source-build).
+Install [Yap! 0.2.4](https://github.com/getmymio/mymio-app/releases/tag/v0.2.4) or later. In **Add-ons**, install or update **Studio** to 0.1.1 or later. Restart Yap! after updating.
 
 Open **Studio → YouTube** for finished edits, voiceovers and Clip Farm exports. **Add MP4** saves a local copy of a video from your computer (up to 2 GB). Preview a video, edit its title and description, then **Save draft** or **Approve**. Neither action uploads the file.
 
-Under **Ready**, choose **Upload or schedule** for one video, or plan several releases together. Confirm the channel, audience, visibility and local times. **Transfers** shows progress. **Upcoming** lists future releases and **History** keeps the upload receipts from this installation. Check YouTube Studio for changes made on YouTube.
+1. For your own channel, open [Google Personal setup](https://console.cloud.google.com/auth/overview/personal) with the Google account that manages it. Choose **Desktop app** and **Download JSON** before closing the setup window. Enable [YouTube Data API v3](https://console.cloud.google.com/apis/library/youtube.googleapis.com) in that project. Keep the file private. [Personal projects only work for their creator](https://support.google.com/cloud/answer/15549945).
+2. Choose **Connect YouTube → Choose desktop client JSON**. Load the file, click **Connect YouTube** again and sign in on Google. For a shared project, follow the External setup instructions in the app.
+3. Filter and sort the library, then choose **Plan releases**. Set the audience and select **Schedule public releases**. Enable **Separate schedule for Shorts** to give each format its own calendar. For example, choose Wednesday at 18:00 for full videos and every day at 12:00 for Shorts.
+4. Review dates in publication order and confirm the channel. Confirmation approves included drafts. Keep Yap! open during transfers, which start up to seven days before release. Check **Transfers** for progress and **Upcoming** for dates YouTube has accepted.
+
+For videos already uploaded through this installation, open **History → Plan private uploads**. YouTube allows scheduling private videos that have never been published. Grant video management permission when prompted to set dates without reuploading. For a single new video, use **Ready → Upload or schedule**.
 
 In **Clip Farm → Prepare my week**, choose a saved recording, a YouTube or Twitch link, or an earlier export. Enable **Watch a Twitch channel** to check for finished streams while Yap! is running. Use recordings you have permission to download and publish.
 
